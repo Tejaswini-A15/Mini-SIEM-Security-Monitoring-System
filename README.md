@@ -125,9 +125,7 @@ python view_alerts.py
 python app.py
 ```
 
-Open your browser and visit:
 
-http://127.0.0.1:5000/
 
 ## Learning Outcomes
 
@@ -147,6 +145,4 @@ http://127.0.0.1:5000/
 - Improved alert management.
 - Exportable security reports.
 
-## Disclaimer
 
-This project is developed for educational purposes as a basic SIEM prototype. It is not intended to replace enterprise-grade security monitoring solutions.
