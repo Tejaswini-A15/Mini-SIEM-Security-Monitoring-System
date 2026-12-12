@@ -1,0 +1,6 @@
+2025-07-15 09:10:11 INFO User login successful
+2025-07-15 09:12:02 ERROR Failed login from 192.168.1.10
+2025-07-15 09:13:20 WARNING Multiple failed login attempts
+2025-07-15 09:15:30 INFO User logout
+2025-07-15 09:18:00 ERROR Failed login from 192.168.1.10
+2025-07-15 09:20:45 INFO User login successful
